@@ -1,0 +1,6 @@
+triage → billing
+routing → payments
+Ошибка оплаты → billing → payments
+triage → unknown
+routing → manual
+Нужен совет → unknown → manual

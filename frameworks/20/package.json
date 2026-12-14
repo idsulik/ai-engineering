@@ -1,0 +1,1 @@
+{"name":"ai-sdk-practice","private":true,"type":"module","scripts":{"test":"node 01.mjs && node 02.mjs && node 03.mjs"},"dependencies":{"@ai-sdk/openai":"4.0.134","ai":"7.1.5","zod":"4.6.7"}}

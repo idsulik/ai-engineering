@@ -1,0 +1,2 @@
+pydantic-ai-slim==2.81.0
+pydantic==2.14.4

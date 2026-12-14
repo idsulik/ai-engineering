@@ -1,0 +1,4 @@
+1 pay → pay
+2 ship → ship
+3 ship → pay
+Точность 0.667

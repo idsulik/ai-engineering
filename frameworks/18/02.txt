@@ -1,0 +1,3 @@
+Каталог: ['build']
+42 failed False
+44 нет данных True
